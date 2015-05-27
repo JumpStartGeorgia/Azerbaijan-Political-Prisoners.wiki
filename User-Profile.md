@@ -11,6 +11,6 @@ If you have an account on the site, then you can update your profile details in 
 5. Enter your current password (required for all changes).
 6. Click Update
 
-## Get new password
+## Request new password
 
 If you forget your password, send an email to a site admin so that they can give you a new one.
