@@ -5,12 +5,12 @@ General notes:
 
 ## Login
 
-1. Navigate to http://dev-prisoners.jumpstart.ge/en/users/sign_in
+1. Navigate to https://prisoners.watch/en/users/sign_in
 2. Login with your email and password (if you don't have an account, contact one of the site admins)
 
 ## Add a new prisoner
 
-1. Navigate to http://dev-prisoners.jumpstart.ge/en/prisoners/new
+1. Navigate to https://prisoners.watch/en/prisoners/new
 2. Enter the name of the prisoner.
 3. Click the button "Add New Incident".
 4. Select a date of arrest. This and the name of the prisoner are the only required fields to create a prisoner; if you don't have any more info about the prisoner, skip to step #10.
@@ -19,18 +19,18 @@ General notes:
 7. Select charges under which the prisoner was arrested. If the charge isn't listed in the dropdown, click the "create it here" link below the dropdown to create it first.
 8. Select the prison where the prisoner is being held. If the prisoner isn't listed in the dropdown, click the "create it here" link below the dropdown to create it first.
 9. If the prisoner has been released, add a date of release and a description of the release.
-10. Click the "Create Prisoner" button. You should see the message "Prisoner was successfully created.", and the prisoner should now be in the list of prisoners at http://dev-prisoners.jumpstart.ge/en/prisoners/
+10. Click the "Create Prisoner" button. You should see the message "Prisoner was successfully created.", and the prisoner should now be in the list of prisoners at https://prisoners.watch/en/prisoners/
 
 ## Add a new prison
 
-1. Navigate to http://dev-prisoners.jumpstart.ge/en/prisons/new
+1. Navigate to https://prisoners.watch/en/prisons/new
 2. Add a name (required)
 3. Add a description (optional)
 4. Click "Create Prison"
 
 ## Add a new article
 
-1. Navigate to http://dev-prisoners.jumpstart.ge/en/articles/new
+1. Navigate to https://prisoners.watch/en/articles/new
 2. Add a number (required)
 3. Select the criminal code to which the article belongs (required)
 4. Add a description (optional)
@@ -38,14 +38,14 @@ General notes:
 
 ## Add a new tag
 
-1. Navigate to http://dev-prisoners.jumpstart.ge/en/tags/new
+1. Navigate to https://prisoners.watch/en/tags/new
 2. Add a name (required)
 3. Add a description (optional)
 4. Click "Create Tag"
 
 ## Editing something that already exists
 
-1. Navigate to the corresponding list (of tags, prisoners, etc.). For example, if you want to edit a prisoner, go to   http://dev-prisoners.jumpstart.ge/en/prisoners
+1. Navigate to the corresponding list (of tags, prisoners, etc.). For example, if you want to edit a prisoner, go to   https://prisoners.watch/en/prisoners
 2. Find the record you want to edit and click the "Edit" button
 3. Make changes
 4. Click the Update button
